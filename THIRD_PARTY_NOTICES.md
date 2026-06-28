@@ -62,3 +62,13 @@ Source: https://s2maps.eu · https://cloudless.eox.at
 Delivered as Terrarium terrain-RGB via the AWS Open Data "Terrain Tiles" program
 (`s3://elevation-tiles-prod`). Source: https://registry.opendata.aws/terrain-tiles/
 · https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+---
+
+## 3. Music: `lib/Anxious_Ascent.mp3`
+
+**Track:** *Anxious Ascent* by Mathias Friis-Hansen
+**Source:** Pixabay Music — https://pixabay.com/music/
+**License:** CC0 1.0 Universal (Public Domain Dedication)
+
+No modifications were made to the original audio file.
