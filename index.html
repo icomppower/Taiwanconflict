@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Taiwan Strait 2029 — Operation SEVERING TIDE · Narrated History Map</title>
 <meta name="description" content="A self-playing 3D documentary of a fictional 2029 Taiwan Strait conflict — Operation SEVERING TIDE. Speculative best-case model built from open-source wargame analyses (CSIS, CNAS). Not a forecast. Not an endorsement." />
+<meta name="author" content="Johnny Lai — https://www.linkedin.com/in/icomppower/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Taiwan Strait 2029 — Operation SEVERING TIDE" />
 <meta property="og:description" content="Fictional speculative 3D documentary of a 2029 Taiwan Strait conflict. Built from CSIS and CNAS wargame analyses. Neutral posture — BLUE/RED colour coding, no faction emblems. Not a forecast. Not an endorsement." />
@@ -67,13 +68,14 @@
   #notes-btn:hover,#lang-btn:hover,#music-btn:hover{background:rgba(216,192,138,.2)}
   #lang-btn,#music-btn{margin-left:6px}
   #music-btn.off{opacity:.5}
-  /* ---------- credits (duo: engine + author; the footer #credit and the upper-left #engine-credit below the © notice) ---------- */
-  #engine-credit{font-family:var(--mono);font-size:9px;letter-spacing:.2px;line-height:1.5;max-width:230px;
-    color:rgba(216,222,232,.72);text-shadow:0 1px 2px #000,0 0 5px #000;pointer-events:none}
+  /* ---------- credits (duo: engine + author; the footer #credit and the upper-left #title .credit) ---------- */
+  #title .credit{margin-top:8px;font-family:var(--mono);font-size:9px;letter-spacing:.2px;color:var(--ink-dim);line-height:1.45;max-width:230px}
+  #title .credit a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(216,192,138,.45);pointer-events:auto}
+  #title .credit a:hover{color:#fff}
   #credit{position:fixed;z-index:6;left:50%;bottom:18px;transform:translateX(-50%);max-width:94vw;text-align:center;line-height:1.5;
     font-family:var(--mono);font-size:10px;letter-spacing:.3px;color:rgba(216,222,232,.66);text-shadow:0 1px 2px #000,0 0 5px #000;pointer-events:none}
-  #credit a,#engine-credit a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(216,192,138,.55);pointer-events:auto}
-  #credit a:hover,#engine-credit a:hover{color:#fff}
+  #credit a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(216,192,138,.55);pointer-events:auto}
+  #credit a:hover{color:#fff}
 
   /* ---------- tiny faction key ---------- */
   #key{position:fixed;z-index:5;top:16px;right:18px;padding:8px 12px;font-size:11px}
@@ -175,7 +177,7 @@
     #title h1{font-size:17px} #caption .ttl{font-size:22px} #caption .narr{font-size:13px}
     #hud-tl{max-width:54vw} #key{max-width:46vw;font-size:10px;top:10px;right:10px;padding:6px 9px}
     #caption .narr .ne{font-size:10.5px}
-    #credit{font-size:8px;bottom:12px} #engine-credit{font-size:8px}
+    #credit{font-size:8px;bottom:12px} #title .credit{font-size:8px}
   }
   /* iPhone-class phones (SE 375 → Pro Max 430): shrink the top row so #title & #key never collide */
   @media (max-width:440px){
@@ -183,7 +185,7 @@
     #title h1{font-size:15px;letter-spacing:1.5px}
     #title .sub{font-size:7px;letter-spacing:1px;margin-top:2px}
     #notes-btn,#lang-btn{font-size:8px;margin-top:5px}
-    #engine-credit{font-size:7px;max-width:165px;line-height:1.4}
+    #title .credit{font-size:7px;margin-top:5px;max-width:165px;line-height:1.35}
     #hud-tl{max-width:48vw} #key{max-width:42vw;font-size:8px;top:10px;right:8px;padding:5px 6px}
     #resume{top:112px}   /* free-look prompt drops below the title/legend row so it never overlaps them */
   }
@@ -201,12 +203,10 @@
       <button id="notes-btn"></button>
       <button id="lang-btn" aria-label="Toggle narration language"></button>
       <button id="music-btn" class="off" title="Music" aria-label="Background music">🔇</button>
+      <div class="credit"><a href="https://github.com/keithligh/cinematic-3d-battle-engine" target="_blank" rel="noopener">cinematic-3d-battle-engine</a> by Keith Li (MIT)</div>
     </div>
     <div id="disclaimer"></div>
-    <div id="engine-credit" lang="en">
-      <div>Built with <a href="https://github.com/keithligh/cinematic-3d-battle-engine" target="_blank" rel="noopener">cinematic-3d-battle-engine</a></div>
-      <div>Created by Keith Li · <a href="https://www.linkedin.com/in/keithlihk/" target="_blank" rel="noopener">Follow on LinkedIn</a></div>
-    </div>
+
     <div id="hint" class="panel"></div>
   </div>
 
@@ -221,10 +221,7 @@
     <div class="meta" id="cap-meta"></div>
   </div>
 
-  <div id="credit" lang="en">
-    <div>Built with <a href="https://github.com/keithligh/cinematic-3d-battle-engine" target="_blank" rel="noopener">cinematic-3d-battle-engine</a></div>
-    <div>Created by Keith Li · <a href="https://www.linkedin.com/in/keithlihk/" target="_blank" rel="noopener">Follow on LinkedIn</a></div>
-  </div>
+  <div id="credit" lang="en">Built by <a href="https://www.linkedin.com/in/icomppower/" target="_blank" rel="noopener">Johnny Lai</a></div>
 
   <!-- minimal transport (auto-hides) -->
   <div id="controls">
